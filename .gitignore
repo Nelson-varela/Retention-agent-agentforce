@@ -1,0 +1,37 @@
+# Salesforce CLI local state: org aliases, metadata catalogs, agent session traces
+.sf/
+.sfdx/
+.localdevserver/
+deploy-options.json
+orgInfo.json
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependencies, logs and test output
+node_modules/
+*.log
+coverage/
+test-results/
+
+# Local credentials, just in case
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.jks
+*.sfdx-auth-url
+*.auth
+
+# Generated when an agent is published: one folder per version, tied to a specific org
+# (agent user, ids). The source of truth is the authoring bundle.
+**/aiAgents/
+**/aiAgentDefinitionVersions/
+
+# Documentation: only the sample policies are part of the repo
+docs/*
+!docs/policies/

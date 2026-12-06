@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Retention Offer</label>
+    <pluralLabel>Retention Offers</pluralLabel>
+    <nameField>
+        <label>Retention Offer Number</label>
+        <type>AutoNumber</type>
+        <displayFormat>RO-{00000}</displayFormat>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ControlledByParent</sharingModel>
+</CustomObject>

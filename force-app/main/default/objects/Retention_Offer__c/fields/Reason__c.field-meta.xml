@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason__c</fullName>
+    <label>Cancellation Reason</label>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Price</fullName><default>false</default><label>Price</label></value>
+            <value><fullName>No Time</fullName><default>false</default><label>No Time</label></value>
+            <value><fullName>Not Using</fullName><default>false</default><label>Not Using</label></value>
+            <value><fullName>Technical</fullName><default>false</default><label>Technical</label></value>
+            <value><fullName>Other</fullName><default>false</default><label>Other</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Offers</fullName>
+    <columns>NAME</columns>
+    <columns>Subscription__c</columns>
+    <columns>Type__c</columns>
+    <columns>Discount_Pct__c</columns>
+    <columns>Duration_Months__c</columns>
+    <columns>Reason__c</columns>
+    <columns>Rule__c</columns>
+    <columns>Accepted__c</columns>
+    <columns>Presented_At__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Offers</label>
+</ListView>

@@ -1,0 +1,28 @@
+LANGUAGE LEARNING SUBSCRIPTION - POLICIES AND FAQ (sample data for the lab)
+
+PLANS
+We offer two plans: Monthly and Annual. Both give access to all languages and lessons.
+
+BILLING AND PAYMENT METHODS
+Monthly plans are charged every month on the renewal date. Annual plans are charged once a year.
+We accept credit card, debit card and PayPal.
+
+CANCELLATION
+You can ask to cancel at any time, in chat or from your account. A cancelled subscription moves to
+"Pending Cancellation" and keeps access until the end of the period already paid. No further charges are made.
+
+REFUNDS
+Monthly payments are not refunded. Annual plans can be refunded in full within 14 days of the charge.
+Refund requests are reviewed by a person on our team.
+
+PAUSE
+A pause freezes the plan with no charge for up to 3 months. It can be offered to customers who ask to cancel.
+
+RETENTION OFFERS
+Offers depend on your plan and your history. A customer can accept at most one retention offer every 365 days.
+
+PROGRESS AND DATA
+Your learning progress is kept for 12 months after the subscription ends.
+
+DUPLICATE OR UNEXPECTED CHARGES
+A person on our team must review any duplicate or unexpected charge.

@@ -1,0 +1,18 @@
+{
+  "packageDirectories": [
+    {
+      "path": "force-app"
+    },
+    {
+      "path": "force-app-agent",
+      "default": true
+    },
+    {
+      "path": "force-app-channel"
+    }
+  ],
+  "name": "agentforce-support",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "68.0"
+}
